@@ -1,0 +1,10 @@
+ok   slice formula for eta_E: 2.76e-07 (tolerance 1e-05)
+ok   integral of P h^-3, relative error: 2.22e-14 (tolerance 1e-09)
+ok   form h^2-(x0.w)^2 at the edge: 7.06e-16 (tolerance 1e-11)
+ok   law at the edge (flat), relative error: 4.19e-03 (tolerance 2e-02)
+ok   law at the edge (long flat, middle), relative error: 3.52e-03 (tolerance 2e-02)
+ok   law at the edge (long flat, near the end), relative error: 4.34e-03 (tolerance 2e-02)
+ok   formula for B_a eta_E: 8.86e-05 (tolerance 1e-02)
+     points with contributions: 150; least value of sign(y) d_y eta_E / absolute integral: 0.307
+ok   sign of y d_y eta_E, largest violation: 0.00e+00 (tolerance 1e-06)
+PASS
